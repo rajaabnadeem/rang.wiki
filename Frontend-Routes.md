@@ -23,6 +23,19 @@ Will display a list of all songs
 Will display and play an individual song selected by the user
 * GET /songs/:id
 
+## /playlists
+Will display a list of all playlists created by the user
+* GET /playlists
+* POST /playlists
+
+## /playlists/:id
+Will display an individual playlist selected by the user
+* GET /playlists/:id
+
+
+
+## BONUS
+
 ## /artists
 Will display a list of all artists
 * GET /artists
@@ -39,11 +52,3 @@ Will display a list of all albums
 Will display an individual album along with its artist and songs
 * GET /albums/:id
 
-## /playlists
-Will display a list of all playlists created by the user
-* GET /playlists
-* POST /playlists
-
-## /playlists/:id
-Will display an individual playlist selected by the user
-* GET /playlists/:id
