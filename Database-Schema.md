@@ -13,7 +13,7 @@
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
 
-- 'id' references the 'user_id' column in the `users_song` table (One-to-Many relationship)
+- 'id' references the 'user_id' column in the `users_songs` table (One-to-Many relationship)
 - 'id' references the 'playlist_id' column in the `Playlist` table (One-to-Many relationship)
 
 
