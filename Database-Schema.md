@@ -7,18 +7,17 @@
 |:------------------|:-----------:|:--------------------------|
 | `id`              | integer     | not null, primary key     |
 | `username`        | varchar(20) | not null, unique          |
-| `email`           | varchar(20) | not null, unique          |
 | `first_name`      | varchar(20) | not null                  |
 | `last_name`       | varchar(20) | not null                  |
 | `password`.       | bytea       | not null                  |
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
 
-- 'id' references the 'user_id' column in the `user_song` table (One-to-One relationship)
+- 'id' references the 'user_id' column in the `user_song` table (One-to-Many relationship)
 - 'id' references the 'playlist_id' column in the `Playlist` table (One-to-Many relationship)
 
 
-## `user_songs`
+## `users_songs`
 
 | column name       | data type   | details                   |
 |:------------------|:-----------:|:--------------------------|
@@ -28,8 +27,8 @@
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
 
-- 'user_id' references the 'id' column in the `Users` table (One-to-One relationship)
-- 'song_id' references the 'id' column in the `Songs` table (One-to-One relationship)
+- 'user_id' references the 'id' column in the `Users` table (Many-to-One relationship)
+- 'song_id' references the 'id' column in the `Songs` table (Many-to-One relationship)
 
 
 ## `Songs`
@@ -44,7 +43,7 @@
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
 
-- 'id' references the 'song_id' column in the 'user_song' table (One-to-One relationship)
+- 'id' references the 'song_id' column in the 'user_song' table (One-to-Many relationship)
 - 'id' references the 'song_id' column in the 'song_playlist' table (One-to-One relationship)
 - 'artist_id' references the 'id' column in the `Artist` table (Many-to-One relationship)
 - 'album_id' references the 'id' column in the `Artist` table (Many-to-One relationship)
@@ -89,11 +88,11 @@
 | `createdAt`       | datetime    | not null                  |
 | `updatedAt`       | datetime    | not null                  |
 
-- 'id' references the 'playlist_id' column in the 'user_playlists' table (One-to-One relationship)
+- 'id' references the 'playlist_id' column in the 'users_playlists' table (One-to-One relationship)
 - 'user_id' references the 'id' column in the 'Users' table (One-to-One relationship)
 
 
-## `user_playlists`
+## `users_playlists`
 
 | column name       | data type   | details                   |
 |:------------------|:-----------:|:--------------------------|
